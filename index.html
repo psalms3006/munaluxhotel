@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Munalux Hotel & Suites | Ihiagwa FUTO</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { luxury: { black: '#0A0A0A', gold: '#D4AF37', grey: '#121212' } },
+                    fontFamily: { serif: ['Playfair Display', 'serif'], sans: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        html,
+        body {
+            background-color: #0A0A0A;
+            scroll-behavior: smooth;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(10, 10, 10, 0.1), rgba(10, 10, 10, 1));
+        }
+
+        .wa-label {
+            opacity: 0;
+            transform: translateX(10px);
+            transition: 0.3s ease;
+            pointer-events: none;
+        }
+
+        .wa-container:hover .wa-label {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
+    </style>
+</head>
+
+<body class="selection:bg-luxury-gold selection:text-black">
+
+    <nav class="fixed top-0 w-full z-[100] px-8 py-5 flex justify-between items-center glass border-b border-white/10">
+        <div class="flex flex-col">
+            <span class="text-luxury-gold font-serif text-2xl tracking-[0.2em] uppercase">Munalux</span>
+            <span class="text-[8px] tracking-[0.4em] text-white/40 uppercase font-bold">Ihiagwa, Owerri</span>
+        </div>
+        <div class="hidden md:flex gap-8 text-[10px] uppercase tracking-widest font-bold text-white/60">
+            <a href="#about" class="hover:text-luxury-gold transition">About</a>
+            <a href="#booking" class="hover:text-luxury-gold transition">Availability</a>
+            <a href="tel:+2348138141959" class="hover:text-luxury-gold transition">Contact</a>
+        </div>
+        <a href="#booking"
+            class="bg-luxury-gold text-black px-6 py-2 text-[10px] font-bold uppercase tracking-widest hover:scale-105 transition">Book
+            Now</a>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center px-6 md:px-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 hero-gradient z-10"></div>
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000"
+                class="w-full h-full object-cover grayscale-[20%]">
+        </div>
+        <div class="relative z-20 max-w-4xl">
+            <h1 class="text-6xl md:text-9xl font-serif leading-none mb-6">Modern <br> <span
+                    class="italic font-light text-luxury-gold">Sanctuary.</span></h1>
+            <p class="text-white/60 tracking-[0.4em] text-[10px] uppercase mb-12 max-w-md leading-relaxed">Exquisite
+                lodging on Futo Back Road, Ihiagwa.</p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="#booking"
+                    class="bg-luxury-gold text-black px-10 py-5 text-[10px] font-bold uppercase tracking-widest text-center shadow-xl hover:bg-white transition">Check
+                    Availability</a>
+                <a href="https://wa.me/2348138141959?text=Hello%20Munalux,%20I'm%20visiting%20the%20website%20and%20want%20to%20inquire%20about%20a%20stay."
+                    target="_blank"
+                    class="glass px-10 py-5 text-[10px] font-bold uppercase tracking-widest border border-white/10 hover:bg-white/5 transition text-center">Chat
+                    with Reception</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: ABOUT & AMENITIES SECTION -->
+    <section id="about" class="py-32 px-6 md:px-20 bg-luxury-grey border-t border-white/5">
+        <div class="max-w-6xl mx-auto">
+
+            <!-- About -->
+            <div class="mb-20 text-center">
+                <h2 class="text-5xl md:text-6xl font-serif italic text-luxury-gold mb-8">About Munalux</h2>
+                <p class="text-white/70 text-sm leading-relaxed max-w-2xl mx-auto">
+                    Located in the heart of Ihiagwa, just minutes from FUTO, Munalux Hotel & Suites offers a serene
+                    escape
+                    for students, professionals, and travelers seeking comfort and convenience. Our commitment to
+                    excellence
+                    ensures every stay is memorable, whether for business or leisure.
+                </p>
+            </div>
+
+            <!-- Amenities Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass p-8 text-center rounded-sm">
+                    <i data-lucide="wifi" class="text-luxury-gold w-10 h-10 mx-auto mb-4"></i>
+                    <h3 class="text-[10px] uppercase tracking-widest text-luxury-gold mb-2">High-Speed WiFi</h3>
+                    <p class="text-white/50 text-xs">Complimentary internet in all suites</p>
+                </div>
+
+                <div class="glass p-8 text-center rounded-sm">
+                    <i data-lucide="wind" class="text-luxury-gold w-10 h-10 mx-auto mb-4"></i>
+                    <h3 class="text-[10px] uppercase tracking-widest text-luxury-gold mb-2">Climate Control</h3>
+                    <p class="text-white/50 text-xs">Air conditioning in every room</p>
+                </div>
+
+                <div class="glass p-8 text-center rounded-sm">
+                    <i data-lucide="clock" class="text-luxury-gold w-10 h-10 mx-auto mb-4"></i>
+                    <h3 class="text-[10px] uppercase tracking-widest text-luxury-gold mb-2">24/7 Reception</h3>
+                    <p class="text-white/50 text-xs">Round-the-clock concierge service</p>
+                </div>
+
+                <div class="glass p-8 text-center rounded-sm">
+                    <i data-lucide="car" class="text-luxury-gold w-10 h-10 mx-auto mb-4"></i>
+                    <h3 class="text-[10px] uppercase tracking-widest text-luxury-gold mb-2">Secure Parking</h3>
+                    <p class="text-white/50 text-xs">Complimentary on-site parking</p>
+                </div>
+
+                <div class="glass p-8 text-center rounded-sm">
+                    <i data-lucide="tv" class="text-luxury-gold w-10 h-10 mx-auto mb-4"></i>
+                    <h3 class="text-[10px] uppercase tracking-widest text-luxury-gold mb-2">Premium Entertainment</h3>
+                    <p class="text-white/50 text-xs">DSTV & streaming services</p>
+                </div>
+
+                <div class="glass p-8 text-center rounded-sm">
+                    <i data-lucide="coffee" class="text-luxury-gold w-10 h-10 mx-auto mb-4"></i>
+                    <h3 class="text-[10px] uppercase tracking-widest text-luxury-gold mb-2">Breakfast Service</h3>
+                    <p class="text-white/50 text-xs">Available upon request</p>
+                </div>
+            </div>
+
+            <!-- Location Highlight -->
+            <div class="mt-20 text-center">
+                <div class="glass p-8 max-w-2xl mx-auto rounded-sm">
+                    <i data-lucide="graduation-cap" class="text-luxury-gold w-8 h-8 mx-auto mb-4"></i>
+                    <h3 class="text-[10px] uppercase tracking-widest text-luxury-gold mb-3">Perfect for FUTO Community
+                    </h3>
+                    <p class="text-white/70 text-sm mb-4">Futo Back Road, Beside Arushi Apartment</p>
+                    <p class="text-white/50 text-xs leading-relaxed">
+                        Ideally positioned for students, parents visiting campus, faculty, and business travelers.
+                        Walking distance to FUTO main gate, with easy access to local amenities and transportation.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="booking" class="py-32 px-6 bg-luxury-black relative">
+        <div
+            class="max-w-xl mx-auto glass p-10 md:p-16 rounded-sm border border-luxury-gold/20 shadow-2xl relative z-10">
+
+            <div class="flex items-center justify-center gap-3 mb-12">
+                <div id="status-dot" class="w-2 h-2 rounded-full bg-green-500 pulse"></div>
+                <p id="status-text" class="text-[9px] uppercase tracking-[0.3em] text-white/60 font-bold">Currently
+                    Accepting Reservations</p>
+            </div>
+
+            <h2 class="text-4xl font-serif mb-12 text-center italic text-luxury-gold">Secure Your Stay</h2>
+
+            <form id="reservationForm" name="reservation" data-netlify="true" class="space-y-8">
+                <input type="hidden" name="form-name" value="reservation" />
+
+                <div>
+                    <label class="text-[10px] uppercase text-luxury-gold tracking-widest mb-3 block">Guest Full
+                        Name</label>
+                    <input type="text" id="guestName" name="guestName"
+                        class="w-full bg-white/5 border-b border-white/20 p-4 outline-none focus:border-luxury-gold transition text-sm"
+                        placeholder="Your Name" required>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <label class="text-[10px] uppercase text-luxury-gold tracking-widest mb-3 block">Select
+                            Suite</label>
+                        <select id="suiteType" name="suiteType"
+                            class="w-full bg-transparent border-b border-white/20 p-4 text-sm outline-none appearance-none">
+                            <option value="Deluxe (₦40,000)">Deluxe (₦40,000)</option>
+                            <option value="Executive (₦65,000)">Executive (₦65,000)</option>
+                            <option value="Royal (₦80,000)">Royal (₦80,000)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="text-[10px] uppercase text-luxury-gold tracking-widest mb-3 block">Payment
+                            Method</label>
+                        <select id="payMethod" name="paymentMethod"
+                            class="w-full bg-transparent border-b border-white/20 p-4 text-sm outline-none appearance-none">
+                            <option value="Front Desk">Pay at Front Desk</option>
+                            <option value="Online (Contact Required)">Contact for Online Payment</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button id="submitBtn" type="button" onclick="handleBooking()"
+                    class="w-full bg-luxury-gold text-black font-bold uppercase py-6 tracking-[0.4em] text-[10px] shadow-lg active:scale-95 transition-all">Complete
+                    Reservation</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="successModal"
+        class="fixed inset-0 z-[300] flex items-center justify-center bg-black/95 hidden backdrop-blur-md px-6">
+        <div class="glass p-12 max-w-sm w-full text-center border border-luxury-gold/30 rounded-3xl">
+            <div
+                class="w-20 h-20 bg-luxury-gold rounded-full flex items-center justify-center mx-auto mb-8 shadow-2xl shadow-luxury-gold/40">
+                <i data-lucide="bell-ring" class="text-black w-10 h-10"></i>
+            </div>
+            <h3 class="text-3xl font-serif text-luxury-gold mb-4 italic">Request Received</h3>
+            <p class="text-white/60 text-[11px] tracking-widest leading-loose mb-10 uppercase text-center">
+                Our concierge in Ihiagwa will contact you shortly to confirm room availability and finalize your
+                check-in.
+            </p>
+            <button onclick="closeSuccess()"
+                class="w-full bg-white text-black py-5 text-[10px] font-bold uppercase tracking-[0.3em] hover:bg-luxury-gold transition">Return
+                Home</button>
+        </div>
+    </div>
+
+    <div class="fixed bottom-8 right-8 z-[110] flex items-center gap-4 wa-container">
+        <div
+            class="wa-label bg-white text-black text-[9px] font-bold uppercase tracking-widest px-4 py-2 rounded-full shadow-xl">
+            Direct Concierge
+        </div>
+        <a href="https://wa.me/2348138141959?text=I'm%20on%20the%20Munalux%20website%20and%20need%20assistance."
+            target="_blank"
+            class="bg-[#25D366] p-5 rounded-full shadow-2xl hover:scale-110 active:scale-90 transition flex items-center justify-center">
+            <i data-lucide="message-circle" class="text-white w-7 h-7 fill-current"></i>
+        </a>
+    </div>
+
+    <footer class="py-24 px-8 text-center border-t border-white/5 bg-luxury-black">
+        <div class="max-w-3xl mx-auto border border-white/10 p-12 glass relative">
+            <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-luxury-gold p-2 rounded-full">
+                <i data-lucide="map-pin" class="text-black w-4 h-4"></i>
+            </div>
+
+            <h4 class="text-[10px] uppercase tracking-[0.4em] text-luxury-gold mb-6 font-bold">Prime Location</h4>
+            <p class="text-xl font-serif mb-2 italic">Futo Back Road</p>
+            <p class="text-white/60 text-sm mb-12">Beside Arushi Apartment, Ihiagwa, Owerri West</p>
+
+            <div class="flex flex-col md:flex-row justify-center items-center gap-10 border-t border-white/5 pt-10">
+                <a href="tel:+2348138141959" class="flex items-center gap-3 group">
+                    <i data-lucide="phone" class="w-4 h-4 text-luxury-gold group-hover:scale-110 transition"></i>
+                    <span class="text-white/60 text-[10px] uppercase tracking-widest hover:text-white transition">+234
+                        813 814 1959</span>
+                </a>
+                <a href="https://www.instagram.com/p/DGDppuSR6nj/" target="_blank"
+                    class="flex items-center gap-3 group">
+                    <i data-lucide="instagram" class="w-4 h-4 text-luxury-gold group-hover:scale-110 transition"></i>
+                    <span
+                        class="text-white/60 text-[10px] uppercase tracking-widest hover:text-white transition">@munalux_suites</span>
+                </a>
+            </div>
+        </div>
+        <p class="text-[8px] uppercase tracking-[0.6em] text-white/20 mt-20">&copy; 2025 Munalux Hotel & Suites | Owerri
+        </p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        function closeSuccess() { document.getElementById('successModal').classList.add('hidden'); }
+
+        async function handleBooking() {
+            const name = document.getElementById('guestName').value.trim();
+            const btn = document.getElementById('submitBtn');
+
+            if (!name) {
+                alert("Please enter your full name to continue.");
+                return;
+            }
+
+            btn.innerText = "NOTIFYING FRONT DESK...";
+            btn.disabled = true;
+
+            const formData = new FormData(document.getElementById('reservationForm'));
+
+            try {
+                await fetch("/", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                    body: new URLSearchParams(formData).toString(),
+                });
+                document.getElementById('successModal').classList.remove('hidden');
+                lucide.createIcons();
+            } catch (err) {
+                document.getElementById('successModal').classList.remove('hidden');
+            } finally {
+                btn.innerText = "COMPLETE RESERVATION";
+                btn.disabled = false;
+            }
+        }
+    </script>
+</body>
+
+</html>
